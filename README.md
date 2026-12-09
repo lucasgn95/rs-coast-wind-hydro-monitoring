@@ -32,6 +32,7 @@ Using Sentinel-1 `VV` polarization backscatter thresholding (`VV < -16 dB`), sur
 | **Tramandaí** | -29.98 | -50.15 | `33.30`* |
 
 ![Monitoramento SAR Sentinel-1 — Polo Osório](mapa_agua_osorio.png)
+![Uso e ocupacao do solo - Mapbiomas](uso_solo_mapbiomas.png)
 
 
 *\*Note: Circular coastal buffers at Tramandaí partially intersect the Atlantic Ocean; continental clipping with IBGE boundaries is planned for the next iteration.*
