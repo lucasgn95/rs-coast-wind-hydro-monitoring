@@ -31,7 +31,7 @@ Using Sentinel-1 `VV` polarization backscatter thresholding (`VV < -16 dB`), sur
 | **Palmares do Sul** | -30.26 | -50.51 | `27.57` |
 | **Tramandaí** | -29.98 | -50.15 | `33.30`* |
 
-![Monitoramento SAR Sentinel-1 — Polo Osório](/mapa enchente osório.png)
+![Monitoramento SAR Sentinel-1 — Polo Osório](/Mapa enchente osório.png)
 
 *\*Note: Circular coastal buffers at Tramandaí partially intersect the Atlantic Ocean; continental clipping with IBGE boundaries is planned for the next iteration.*
 
